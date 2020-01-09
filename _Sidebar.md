@@ -2,6 +2,6 @@
 * [Home](https://github.com/zripka/can-ale-map/wiki)
 
 **Road Map**
-* [Big picture]()
-* [Note on versioning](https://github.com/zripka/can-ale-map/wiki/Versioning)
-* [Version 1.0.0]()
+* [Big picture](https://github.com/zripka/can-ale-map/Big-picture)
+* [Note on versioning](https://github.com/zripka/can-ale-map/wiki/Note-on-versioning)
+* [Version 1.0.0](https://github.com/zripka/can-ale-map/Version-1.0.0)
