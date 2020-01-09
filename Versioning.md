@@ -1,0 +1,1 @@
+MAJOR.MINOR.PATCH as per [semantic versioning](https://semver.org/).
