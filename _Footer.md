@@ -1,0 +1,1 @@
+Developed for the Geo-social Determinants of Health Research Group, McGill University. Montreal, Quebec, Canada. Questions: zripka@gmail.com
