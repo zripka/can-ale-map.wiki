@@ -1,6 +1,8 @@
 ## Features
 - [x] display the 2016 Can-ALE value of each Canadian dissemination area by colour
 - [ ] address lookup bar
+- [ ] cleaner visual presentation, possibly a toolbar
+- [ ] eventually add both 2016 data (current version) and 2006 with option to toggle between
 - [ ] sociodemographic information relating to each dissemination area
   - [ ] active transportation rates
   - [ ] average income of residents
@@ -14,9 +16,10 @@
     - [ ] heart disease
   - [ ] green space (NDVI)
   - [ ] information relating to average sleep
-  - [ ] the Can-ALE component information:
+  - [ ] air pollution rates
+    - [ ] NO2
+    - [ ] PM 2.5
+  - [ ] the Can-ALE component information (either raw or by quintile):
     - [ ] population density
     - [ ] intersection density
     - [ ] POI density
-- [ ] cleaner visual presentation, possibly a toolbar
-- [ ] eventually add both 2016 data (current version) and 2006 with option to toggle between
