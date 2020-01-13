@@ -2,13 +2,21 @@
 - [x] display the 2016 Can-ALE value of each Canadian dissemination area by colour
 - [ ] address lookup bar
 - [ ] sociodemographic information relating to each dissemination area
+  - [ ] active transportation rates
+  - [ ] average income of residents
+  - [ ] driving rates and other information relating to transportation
+  - [ ] ratio of renters vs. owners
+  - [ ] ethnicity of residents
+  - [ ] education levels of residents
+  - [ ] average age of buildings
+  - [ ] disease incidence
+    - [ ] type-2 diabetes
+    - [ ] heart disease
+  - [ ] green space (NDVI)
+  - [ ] information relating to average sleep
   - [ ] the Can-ALE component information:
     - [ ] population density
     - [ ] intersection density
     - [ ] POI density
-  - [ ] active transportation rates
-  - [ ] income
-  - [ ] driving rates and other information relating to transportation
-  - [ ] ratio of renters vs. owners
 - [ ] cleaner visual presentation, possibly a toolbar
 - [ ] eventually add both 2016 data (current version) and 2006 with option to toggle between
