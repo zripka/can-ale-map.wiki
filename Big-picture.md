@@ -1,7 +1,9 @@
 ## Features
 - [x] display the 2016 Can-ALE value of each Canadian dissemination area by colour
 - [ ] address lookup bar
+- [ ] "identify features" tool: clicking on a dissemination area triggers a popup with the associated sociodemographic information
 - [ ] cleaner visual presentation, possibly a toolbar
+- [ ] include information like street names that allow easier identification of locations
 - [ ] eventually add both 2016 data (current version) and 2006 with option to toggle between
 - [ ] sociodemographic information relating to each dissemination area
   - [ ] active transportation rates
