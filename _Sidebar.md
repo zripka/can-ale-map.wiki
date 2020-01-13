@@ -5,3 +5,4 @@
 * [Big picture](https://github.com/zripka/can-ale-map/wiki/Big-picture)
 * [Note on versioning](https://github.com/zripka/can-ale-map/wiki/Note-on-versioning)
 * [Version 1.0.0](https://github.com/zripka/can-ale-map/wiki/Version-1.0.0)
+* [Version 1.1.0](https://github.com/zripka/can-ale-map/wiki/Version-1.1.0)
